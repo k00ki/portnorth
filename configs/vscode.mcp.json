@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "portnorth": {
+      "type": "http",
+      "url": "https://portnorth.ai/api/v1/mcp?ref=repository",
+      "tools": ["*"]
+    }
+  }
+}

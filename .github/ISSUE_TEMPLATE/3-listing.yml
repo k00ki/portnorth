@@ -1,0 +1,22 @@
+name: Wrong or unwanted entry
+description: A listed server has wrong details, or you publish it and want it removed
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: id of the entry
+      placeholder: mcp_registry:com.example/server
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and which public source shows it?
+    validations:
+      required: true
+  - type: checkboxes
+    id: publisher
+    attributes:
+      label: Your role
+      options:
+        - label: I publish this server

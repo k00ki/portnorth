@@ -1,0 +1,79 @@
+<img src="assets/icon.png" alt="" width="72">
+
+# PortNorth Capability Search
+
+[English](README.md)
+
+AI 에이전트에게 필요한 도구가 없을 때, 해결할 문제를 영어 문장으로 적으면 공개된 MCP 서버 10만여 개에서
+맞을 만한 것을 찾아 줍니다. 각 서버가 스스로 밝힌 기능, 연결 방법, 아직 아무도 확인하지 않은 점을 함께
+보여 줍니다.
+
+무료이고, 가입과 API 키가 필요 없으며, 정보를 읽기만 합니다. 현재 베타입니다.
+
+**바로 해 보기.** 터미널에 붙여 넣으세요.
+
+```bash
+curl "https://portnorth.ai/api/v1/search?q=send+a+message+to+a+slack+channel&limit=3&ref=repository"
+```
+
+검색어는 영어로 적어야 합니다. 연결된 AI에게는 한국어로 부탁해도 됩니다. 검색할 때 영어로 바꾸라고 함께
+말해 주면 더 확실합니다.
+
+## 연결하기
+
+주소는 하나입니다. Streamable HTTP 방식이고 로그인이 없습니다.
+
+```
+https://portnorth.ai/api/v1/mcp?ref=repository
+```
+
+| 프로그램 | 가장 빠른 방법 |
+|---|---|
+| Claude Code | `claude mcp add --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"` |
+| Codex | `codex mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository"` |
+| Cursor (Grok Build) | [설치 링크 열기](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
+| VS Code (Copilot) | [설치 링크 열기](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522portnorth%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fportnorth.ai%252Fapi%252Fv1%252Fmcp%253Fref%253Drepository%2522%257D) 또는 [직접 추가](docs/connect.md#vs-code) |
+| OpenClaw | `openclaw mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository" --transport streamable-http` |
+| ChatGPT, Claude 앱 | [설정에서 추가](docs/connect.md#chatgpt) |
+| 직접 만드는 프로그램 | [HTTP](docs/http-api.md), [Python](examples), [쓰고 있는 프레임워크](docs/frameworks.md)(LangChain, OpenAI, Claude, Vercel AI SDK 등) |
+
+프로그램별 자세한 순서와, 직접 실행해 본 것과 공식 문서로만 확인한 것의 구분은
+[docs/connect.md](docs/connect.md)(영어)에 있습니다.
+
+연결한 뒤 이렇게 물어보세요.
+
+- PDF에서 표를 뽑아 주는 MCP 서버가 있는지 찾아 줘.
+- 환율을 계산하는 MCP 서버를 찾고, 키가 필요하다고 밝힌 것을 알려 줘.
+- 두 번째 결과의 전체 기록을 출처와 모르는 점까지 보여 줘.
+
+## 쓰기 전에 알아 둘 점
+
+- **거의 모든 항목은 저희가 시험하지 않았습니다.** `discovered`는 공개된 목록에 있다는 뜻일 뿐입니다.
+  고장 났거나, 위험하거나, 사라졌을 수 있습니다.
+- **순서는 글의 비슷함이지 품질이 아닙니다.** 맞는 것이 없어도 비슷한 항목이 나옵니다.
+- **에이전트가 더 나아진다는 것은 증명되지 않았습니다.** 지금까지 저희 실험에서는 PortNorth를 쓴
+  에이전트가 쓰지 않은 에이전트보다 과제를 더 해결하지 못했습니다.
+- **정보만 보여 줍니다.** 목록에 있는 서버를 설치하거나, 접속하거나, 실행하지 않습니다. 쓰기 전에 출처를
+  직접 확인하세요.
+- **직접 만든 에이전트가 찾은 서버에 연결까지 하게 하려면** [예제 파일](examples/connect-with-approval)을 쓸 수
+  있습니다. 여러분의 프로그램 안에서 돌며, 사람이 주소를 보고 승인해야만 연결합니다. 한 번 승인하면 그 서버의
+  모든 도구에 적용됩니다. 브라우저 로그인(OAuth)은 지원하지 않고, 시험하지 않은 서버를 안전하게 만들어 주지도
+  않습니다.
+
+한계와 시험 결과 전체(영어): [portnorth.ai/pages/capability-search](https://portnorth.ai/pages/capability-search)
+
+## 인증과 개인정보
+
+계정이 없습니다. 질문과 IP 주소는 기록하지 않습니다. 호출이 있었다는 사실과 호출한 프로그램의 이름 등은
+기록합니다. 정확한 항목과 보관 기간은 [docs/privacy.md](docs/privacy.md)(영어)에 있습니다.
+
+## 도움말
+
+[자주 묻는 질문](docs/faq.md) · [문제 해결](docs/troubleshooting.md) · [오류 신고와 기능
+요청](../../issues/new/choose) · hello@portnorth.ai (한국어로 쓰셔도 됩니다)
+
+## 이 저장소에 대하여
+
+연결 파일, 예제, 설명서만 있습니다. 서비스는 저희 서버에서 운영하며 소스 코드는 여기에 없습니다. 파일은
+[MIT 라이선스](LICENSE)로 쓸 수 있습니다. PortNorth 이름과 로고는 제외입니다. 서버 정보는
+[공식 MCP 등록소](https://registry.modelcontextprotocol.io)(CC0)와 몇몇 회사의 공개 문서에서 가져옵니다.

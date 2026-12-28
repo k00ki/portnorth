@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "portnorth-search",
+  "version": "0.3.0",
+  "description": "Searches more than 100,000 listed MCP servers by the problem you describe. Shows how to connect and what is unknown. Free, no sign-in, read-only.",
+  "author": {
+    "name": "PortNorth",
+    "email": "hello@portnorth.ai",
+    "url": "https://portnorth.ai"
+  },
+  "homepage": "https://portnorth.ai/pages/capability-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "search",
+    "discovery",
+    "tools"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PortNorth Capability Search",
+        "shortDescription": "Find MCP servers by problem",
+        "longDescription": "Describe a problem in plain English and get existing MCP servers that may solve it: what each says it does, how to connect, and whether it declares credentials (often unknown). A second tool gives the full record of one result, with its source and what is unknown.\n\nWhat to know before you rely on it:\n- Nearly all entries are untested by us. \"discovered\" means only that a public source lists them.\n- Order is likeness of text, not quality. Similar entries appear even when none fits.\n- It only shows information. It does not install, connect to or run any server.\n\nThe data comes from the official MCP Registry (public domain) and from the public documentation of a few companies. No sign-in. We do not record your question. In beta: fields may change.",
+        "developerName": "PortNorth",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Search MCP servers by problem",
+          "Show the full record of one server"
+        ],
+        "websiteURL": "https://portnorth.ai/pages/capability-search",
+        "privacyPolicyURL": "https://portnorth.ai/pages/privacy",
+        "defaultPrompt": [
+          "Is there an MCP server that extracts tables from PDF files?",
+          "Which MCP servers convert currencies, and which declare an API key?",
+          "Find MCP servers for PostgreSQL and say which are read-only."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: Feature request
+description: Something that would make PortNorth more useful to you or your agent
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. 한국어로 쓰셔도 됩니다.
+  - type: textarea
+    id: task
+    attributes:
+      label: What are you or your agent trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: wish
+    attributes:
+      label: What is missing today?
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you solve it now?

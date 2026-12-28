@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem or private matter
+    url: https://portnorth.ai/pages/corrections
+    about: Issues are public. For anything private, write to hello@portnorth.ai instead.

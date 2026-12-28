@@ -1,0 +1,100 @@
+<img src="assets/icon.png" alt="" width="72">
+
+# PortNorth Capability Search
+
+[한국어](README.ko.md)
+
+Your agent needs a tool it does not have. Describe the problem in plain English, and PortNorth searches
+more than 100,000 listed MCP servers for ones that may solve it: what each says it does, how to connect,
+and what nobody has checked.
+
+Free, no sign-up, no API key, read-only. In beta.
+
+**Try it now.** Paste this into a terminal:
+
+```bash
+curl "https://portnorth.ai/api/v1/search?q=send+a+message+to+a+slack+channel&limit=3&ref=repository"
+```
+
+## Connect your agent
+
+One address, Streamable HTTP, no sign-in:
+
+```
+https://portnorth.ai/api/v1/mcp?ref=repository
+```
+
+| Program | Quickest way |
+|---|---|
+| Claude Code | `claude mcp add --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"` |
+| Codex | `codex mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository"` |
+| Cursor (Grok Build) | [Open the install link](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
+| VS Code (Copilot) | [Open the install link](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522portnorth%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fportnorth.ai%252Fapi%252Fv1%252Fmcp%253Fref%253Drepository%2522%257D), or [add it by hand](docs/connect.md#vs-code) |
+| OpenClaw | `openclaw mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository" --transport streamable-http` |
+| ChatGPT, Claude apps | [Add it in the settings](docs/connect.md#chatgpt) |
+| Your own code | [HTTP](docs/http-api.md), [Python](examples) or [your framework](docs/frameworks.md): LangChain, OpenAI, Claude, Vercel AI SDK and others |
+
+Every program, step by step, with what we have run ourselves and what we only read in the official
+documentation: **[docs/connect.md](docs/connect.md)**
+
+Then ask your agent something like:
+
+- Is there an existing MCP server that extracts tables from PDF files?
+- Find MCP servers that convert currencies, and tell me which declare a key.
+- Show the full record of the second result, with its source and what is unknown.
+
+## What comes back
+
+The first of three results for "send a message to a slack channel", on 28 December 2026:
+
+```json
+{
+  "id": "company_docs:com.slack/mcp",
+  "name": "Slack",
+  "description": "Search Slack messages, files, channels and people, read channels and threads, send messages and draft them. Run by Slack. Needs an MCP client backed by a regis…",
+  "connect": {"type": "streamable-http", "url": "https://mcp.slack.com/mcp"},
+  "authentication": "required",
+  "evidence": {"state": "discovered"},
+  "matched": ["send", "message", "slack", "channel"]
+}
+```
+
+More, including a search that finds nothing suitable: [docs/example-results.md](docs/example-results.md)
+
+| Tool | What it does |
+|---|---|
+| `search_capabilities` | Finds listed MCP servers for a problem described in English |
+| `get_capability` | Gives the full record of one result: endpoints, packages, version, source, unknowns |
+
+## Before you rely on it
+
+- **Nearly all entries are untested by us.** `discovered` means only that a public source lists the server.
+  It may be broken, unsafe or gone.
+- **Order is likeness of text, not quality.** Similar entries appear even when none fits.
+- **We have not shown that it makes agents better.** In our own experiments so far, agents with it did not
+  solve more tasks than agents without it.
+- **It only shows information.** It never installs, connects to or runs a listed server. Check the source
+  yourself before you do.
+- **If you want your own agent to connect to a server it found**, there is an
+  [example file](examples/connect-with-approval) for that. It runs in your program and connects only after a
+  person has seen and approved the address. One approval covers all tools of that server. It does not support
+  sign-in through a browser (OAuth), and it does not make an untested server safe.
+
+Limits and test results in full: [portnorth.ai/pages/capability-search](https://portnorth.ai/pages/capability-search)
+
+## Privacy
+
+There is no account. We do not record your question or your IP address. We do record that a call happened,
+with the name of the calling program. What exactly, and for how long: [docs/privacy.md](docs/privacy.md)
+
+## Help
+
+[Questions](docs/faq.md) · [Troubleshooting](docs/troubleshooting.md) · [Report a problem or ask for a
+feature](../../issues/new/choose) · hello@portnorth.ai
+
+## About this repository
+
+It holds connection files, examples and documentation. The service is hosted, and its source code is not
+here. The files are under the [MIT license](LICENSE). The PortNorth name and logo are not.
+The server data comes from the [official MCP Registry](https://registry.modelcontextprotocol.io) (public
+domain, CC0) and from the public documentation of a few companies.

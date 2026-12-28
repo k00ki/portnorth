@@ -1,0 +1,41 @@
+name: Problem
+description: The connection, a search or an instruction does not work
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Leave out passwords, keys, names and private questions.
+        한국어로 쓰셔도 됩니다.
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program
+      options:
+        - Claude Code
+        - Claude app
+        - ChatGPT
+        - Codex
+        - Cursor (Grok Build)
+        - VS Code
+        - OpenClaw
+        - HTTP or Python
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what you saw. Include the error message.
+    validations:
+      required: true
+  - type: input
+    id: search
+    attributes:
+      label: Search text
+      description: Only if it matters and holds nothing private
+  - type: input
+    id: version
+    attributes:
+      label: Version of the program and operating system

@@ -1,0 +1,10 @@
+{
+  "name": "portnorth-search",
+  "version": "0.3.0",
+  "description": "Searches more than 100,000 listed MCP servers by the problem you describe. Shows how to connect and what is unknown. Free, no sign-in, read-only.",
+  "mcpServers": {
+    "portnorth": {
+      "httpUrl": "https://portnorth.ai/api/v1/mcp?ref=repository"
+    }
+  }
+}
