@@ -10,7 +10,7 @@ and what nobody has checked.
 
 Free, no sign-up, no API key, read-only. In beta.
 
-**Try it now.** Paste this into a terminal:
+**Try it now** in the search box at **[portnorth.ai](https://portnorth.ai/)**, or paste this into a terminal:
 
 ```bash
 curl "https://portnorth.ai/api/v1/search?q=send+a+message+to+a+slack+channel&limit=3&ref=repository"
@@ -28,11 +28,14 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 |---|---|
 | Claude Code | `claude mcp add --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"` |
 | Codex | `codex mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository"` |
-| Cursor (Grok Build) | [Open the install link](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
+| Cursor | [Open the install link](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
 | VS Code (Copilot) | [Open the install link](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522portnorth%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fportnorth.ai%252Fapi%252Fv1%252Fmcp%253Fref%253Drepository%2522%257D), or [add it by hand](docs/connect.md#vs-code) |
 | OpenClaw | `openclaw mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository" --transport streamable-http` |
 | ChatGPT, Claude apps | [Add it in the settings](docs/connect.md#chatgpt) |
 | Your own code | [HTTP](docs/http-api.md), [Python](examples) or [your framework](docs/frameworks.md): LangChain, OpenAI, Claude, Vercel AI SDK and others |
+
+Claude Code adds it to the current project only. For all your projects, put `--scope user` before
+`portnorth`. Check it with `claude mcp get portnorth`.
 
 Every program, step by step, with what we have run ourselves and what we only read in the official
 documentation: **[docs/connect.md](docs/connect.md)**
@@ -59,12 +62,27 @@ The first of three results for "send a message to a slack channel", on 28 Decemb
 }
 ```
 
-More, including a search that finds nothing suitable: [docs/example-results.md](docs/example-results.md)
+Five real cases and how to read them, including one where nothing clearly fits:
+**[docs/usage-examples.md](docs/usage-examples.md)**. Complete answers: [docs/example-results.md](docs/example-results.md)
+
+**Watch it:** [30-second demo in ChatGPT](assets/demo-30s.mp4), without sound.
 
 | Tool | What it does |
 |---|---|
 | `search_capabilities` | Finds listed MCP servers for a problem described in English |
 | `get_capability` | Gives the full record of one result: endpoints, packages, version, source, unknowns |
+
+## When to use it, and when not
+
+| Worth a search | Not needed |
+|---|---|
+| Your agent cannot do something, and you do not know whether a tool for it exists | Your agent can already do it, such as summarising a text |
+| The work happens in an outside service, and you want to know whether you can connect to it | You want a fact or news: use web search |
+| You are about to write a connector and want to see first what is there | You already know which server you want |
+
+**How is this different from asking the AI or searching the web?** A search returns, in one structured answer,
+listed servers with the address or package to connect to, the source of each entry and what is unknown. That
+is all we claim: whether it leads to better work is not shown. More: [docs/overview.md](docs/overview.md)
 
 ## Before you rely on it
 
@@ -84,8 +102,9 @@ Limits and test results in full: [portnorth.ai/pages/capability-search](https://
 
 ## Privacy
 
-There is no account. We do not record your question or your IP address. We do record that a call happened,
-with the name of the calling program. What exactly, and for how long: [docs/privacy.md](docs/privacy.md)
+There is no account. We do not store your question or your IP address. During a limited observation we do
+record that a call happened, with the name of the calling program and, for most programs, a code made from the
+IP address. What exactly, and for how long: [docs/privacy.md](docs/privacy.md)
 
 ## Help
 

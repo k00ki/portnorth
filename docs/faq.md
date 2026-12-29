@@ -4,6 +4,28 @@
 A small service that gives an AI program an extra ability, such as reading a calendar or converting a file.
 [MCP](https://modelcontextprotocol.io) is the open standard for connecting them.
 
+**When should I use it, and when not?**
+Use it when your agent lacks an ability and you do not know whether a tool for it exists. Do not use it for
+what your agent can already do, for facts and news, or when you already know the server.
+[More](overview.md#when-it-is-worth-a-search)
+
+**How is it different from asking the AI, or from a web search?**
+It returns listed servers in one structured answer, with the address or package to connect to, the source and
+what is unknown. An AI without a search answers from what it learned earlier. A web search covers far more than
+MCP servers and is often the better choice. We have not shown that PortNorth leads to better results.
+
+**How is it different from the official MCP Registry?**
+The registry is our main source. PortNorth lets you search it by problem and lets an agent do that by itself.
+It also holds a few servers that companies document but the registry does not list.
+
+**Does it make my agent better?**
+We have not shown that. In our own experiments so far, agents with it did not solve more tasks than agents
+without it.
+
+**Will my agent use it by itself?**
+Sometimes. That depends on the program and the model. To be sure, ask: "Search PortNorth for an MCP server
+that …"
+
 **Does PortNorth do the task for me?**
 No. It tells you or your agent which existing servers may do it and how to connect. You decide.
 
@@ -13,6 +35,10 @@ No. It never contacts them.
 **Are the results safe?**
 We do not know. Nearly all are untested by us. Look at the publisher, the source and the permissions first,
 and do not give a server credentials only because it appeared here.
+
+**Can a description contain orders to my agent?**
+Yes. Publishers write the descriptions. We remove some clear cases when we answer and miss others. Your agent
+should treat them as data. Every answer says so.
 
 **Is the first result the best one?**
 Not necessarily. The order is likeness of text. We do not sell places in it.
@@ -33,7 +59,13 @@ A public source lists the server, and we publish no test of it. The other states
 English. Your agent can translate your request first.
 
 **Does it cost anything?**
-No.
+No. A server that you find may cost money. The price is usually unknown to us.
+
+**Do you store my question?**
+No. It is used to answer and is not stored. What we do record is on the [privacy page](privacy.md).
+
+**How many requests can I make?**
+60 per minute from one address, 30 at once. One task of an agent can take several.
 
 **Where does the data come from, and how fresh is it?**
 From the official MCP Registry, checked for changes every six hours, and from the public documentation of a

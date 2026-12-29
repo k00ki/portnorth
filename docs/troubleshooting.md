@@ -12,6 +12,8 @@ If you get JSON, the service works and the problem is in the connection settings
 |---|---|
 | `no matches found` in the terminal | Put the address in quotation marks. The shell read the `?` as a wildcard |
 | Claude Code: the server has a "url" but no "type" | Add `"type": "http"` to the entry in `.mcp.json` |
+| Claude Code: it warned about a URL without a transport, or the server fails to start | The address was saved as a program. Run `claude mcp remove portnorth`, then add it again with `--transport http` |
+| Claude Code: it is missing in another folder | It was added to one project only. Add it again with [`--scope user`](connect.md#claude-code) |
 | Claude Code: pending approval | Start `claude` in the project folder and approve the server |
 | The program asks for a login or a key | Choose no authentication. PortNorth has none |
 | Opening the MCP address in a browser shows an error | That is normal: it is for programs. Use the search address above |

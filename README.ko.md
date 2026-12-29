@@ -10,7 +10,7 @@ AI 에이전트에게 필요한 도구가 없을 때, 해결할 문제를 영어
 
 무료이고, 가입과 API 키가 필요 없으며, 정보를 읽기만 합니다. 현재 베타입니다.
 
-**바로 해 보기.** 터미널에 붙여 넣으세요.
+**바로 해 보기.** [portnorth.ai](https://portnorth.ai/)의 검색창에 영어로 적거나, 터미널에 붙여 넣으세요.
 
 ```bash
 curl "https://portnorth.ai/api/v1/search?q=send+a+message+to+a+slack+channel&limit=3&ref=repository"
@@ -31,11 +31,14 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 |---|---|
 | Claude Code | `claude mcp add --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"` |
 | Codex | `codex mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository"` |
-| Cursor (Grok Build) | [설치 링크 열기](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
+| Cursor | [설치 링크 열기](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
 | VS Code (Copilot) | [설치 링크 열기](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522portnorth%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fportnorth.ai%252Fapi%252Fv1%252Fmcp%253Fref%253Drepository%2522%257D) 또는 [직접 추가](docs/connect.md#vs-code) |
 | OpenClaw | `openclaw mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository" --transport streamable-http` |
 | ChatGPT, Claude 앱 | [설정에서 추가](docs/connect.md#chatgpt) |
 | 직접 만드는 프로그램 | [HTTP](docs/http-api.md), [Python](examples), [쓰고 있는 프레임워크](docs/frameworks.md)(LangChain, OpenAI, Claude, Vercel AI SDK 등) |
+
+Claude Code에서는 지금 프로젝트에만 추가됩니다. 모든 프로젝트에서 쓰려면 `portnorth` 앞에 `--scope user`를
+넣으세요. `claude mcp get portnorth`로 확인합니다.
 
 프로그램별 자세한 순서와, 직접 실행해 본 것과 공식 문서로만 확인한 것의 구분은
 [docs/connect.md](docs/connect.md)(영어)에 있습니다.
@@ -45,6 +48,22 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 - PDF에서 표를 뽑아 주는 MCP 서버가 있는지 찾아 줘.
 - 환율을 계산하는 MCP 서버를 찾고, 키가 필요하다고 밝힌 것을 알려 줘.
 - 두 번째 결과의 전체 기록을 출처와 모르는 점까지 보여 줘.
+
+30초 시연 영상(소리 없음): [assets/demo-30s.mp4](assets/demo-30s.mp4)
+
+실제 검색 다섯 가지와 결과 읽는 법: [docs/usage-examples.md](docs/usage-examples.md)(영어)
+
+## 언제 쓰고, 언제 쓰지 않나
+
+| 찾아볼 만할 때 | 필요 없을 때 |
+|---|---|
+| AI가 못 하는 일이 있고, 그런 도구가 있는지 모를 때 | 글 요약처럼 AI가 이미 할 수 있는 일일 때 |
+| 외부 서비스 안에서 하는 일이라, 연결할 방법이 있는지 알고 싶을 때 | 사실이나 뉴스를 알고 싶을 때(웹 검색이 낫습니다) |
+| 연결 프로그램을 직접 만들기 전에, 이미 있는지 보고 싶을 때 | 쓸 서버를 이미 알 때 |
+
+**AI에게 그냥 묻거나 웹에서 찾는 것과 무엇이 다른가요?** 목록에 있는 서버를 연결 주소나 패키지, 출처, 모르는
+점과 함께 정리된 답 하나로 돌려줍니다. 여기까지가 저희가 말할 수 있는 전부입니다. 일을 더 잘하게 된다는 것은
+확인되지 않았습니다. 자세히: [docs/overview.md](docs/overview.md)(영어)
 
 ## 쓰기 전에 알아 둘 점
 
@@ -64,8 +83,8 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 
 ## 인증과 개인정보
 
-계정이 없습니다. 질문과 IP 주소는 기록하지 않습니다. 호출이 있었다는 사실과 호출한 프로그램의 이름 등은
-기록합니다. 정확한 항목과 보관 기간은 [docs/privacy.md](docs/privacy.md)(영어)에 있습니다.
+계정이 없습니다. 질문과 IP 주소는 저장하지 않습니다. 정해진 관측 기간에는 호출이 있었다는 사실과 호출한
+프로그램의 이름, 그리고 대부분의 프로그램은 IP 주소로 만든 코드를 기록합니다. 정확한 항목과 보관 기간은 [docs/privacy.md](docs/privacy.md)(영어)에 있습니다.
 
 ## 도움말
 

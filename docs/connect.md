@@ -26,6 +26,9 @@ All instructions were compared with each product's official documentation on 28 
 | [HTTP](http-api.md) and [Python](../examples) | Yes | |
 | [Agent frameworks](frameworks.md) | Most of them, see the end of that page | |
 
+To check that it works, ask your agent: "Search PortNorth for an MCP server that adds subtitles to a video."
+The answer should name a few servers and say that they are untested.
+
 Something wrong or out of date? [Tell us](../../../issues/new/choose).
 
 ## Claude Code
@@ -34,8 +37,15 @@ Something wrong or out of date? [Tell us](../../../issues/new/choose).
 claude mcp add --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"
 ```
 
-This adds it to the current project only. Add `--scope user` before the name to have it in all your
-projects. Check it with `claude mcp get portnorth`.
+This adds it to the current project only. Check it there with `claude mcp get portnorth`.
+
+If it does not appear in another folder, that is the reason. To have it in all your projects:
+
+```bash
+claude mcp add --scope user --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"
+```
+
+Do not leave out `--transport http`: without it Claude Code saves the address as a program to start.
 
 To share it with your team, save [configs/claude-code.mcp.json](../configs/claude-code.mcp.json) as `.mcp.json`
 in the project's main folder. Claude Code asks each person for approval before it uses the server.
@@ -58,6 +68,9 @@ On a Team or Enterprise plan, an owner adds it in the organization settings.
 3. Enter a name, such as `PortNorth`, and the address. Choose no authentication.
 4. Read the risk warning and confirm. Select **Create as a plugin**, then install it.
 5. In a new conversation, type `@` and choose the plugin.
+
+[A silent recording](https://portnorth.ai/media/chatgpt-demo.mp4) (3:43) shows eight questions in ChatGPT with
+PortNorth added this way.
 
 If you do not see **Add custom MCP server**, your account or workspace does not allow it.
 
