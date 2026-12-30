@@ -33,6 +33,21 @@ Something wrong or out of date? [Tell us](../../../issues/new/choose).
 
 ## Claude Code
 
+The plugin adds the search and a skill, a short text that tells Claude when a search is worth it and to ask you
+first. It is there in all your projects:
+
+```bash
+claude plugin install portnorth --marketplace k00ki/portnorth
+```
+
+This needs version 2.1.292 or later. In a session, `/plugin install portnorth --marketplace k00ki/portnorth` does the
+same. [What it contains, may do and how to remove it](../plugins/portnorth)
+
+If you added PortNorth before in the way below, remove that first, or Claude may see the search twice:
+`claude mcp remove portnorth`.
+
+### The search only
+
 ```bash
 claude mcp add --transport http portnorth "https://portnorth.ai/api/v1/mcp?ref=repository"
 ```
@@ -75,6 +90,18 @@ PortNorth added this way.
 If you do not see **Add custom MCP server**, your account or workspace does not allow it.
 
 ## Codex
+
+The plugin adds the search and the same skill:
+
+```bash
+codex plugin marketplace add k00ki/portnorth
+codex plugin add portnorth@portnorth
+```
+
+[What it contains, may do and how to remove it](../plugins/portnorth). The Codex IDE extension has no plugins: use
+the way below.
+
+### The search only
 
 ```bash
 codex mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository"

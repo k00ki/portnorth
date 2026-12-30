@@ -1,0 +1,17 @@
+{
+  "name": "portnorth",
+  "owner": {
+    "name": "PortNorth",
+    "email": "hello@portnorth.ai"
+  },
+  "metadata": {
+    "description": "PortNorth for AI agents"
+  },
+  "plugins": [
+    {
+      "name": "portnorth",
+      "source": "./plugins/portnorth",
+      "description": "Finds existing public tools for a task: a free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first."
+    }
+  ]
+}

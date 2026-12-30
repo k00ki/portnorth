@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "portnorth",
+  "version": "0.1.0",
+  "description": "Finds existing public tools for a task: a free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first.",
+  "author": {
+    "name": "PortNorth",
+    "email": "hello@portnorth.ai",
+    "url": "https://portnorth.ai"
+  },
+  "homepage": "https://portnorth.ai",
+  "repository": "https://github.com/k00ki/portnorth",
+  "license": "MIT",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PortNorth",
+        "shortDescription": "Find existing tools for a task",
+        "longDescription": "Your AI describes the missing function in a few words and gets public tools that may have it, with source, conditions and what is unknown. Nearly all entries are untested by us. It installs, connects and runs nothing.",
+        "developerName": "PortNorth",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "websiteURL": "https://portnorth.ai",
+        "privacyPolicyURL": "https://portnorth.ai/pages/privacy",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png",
+        "defaultPrompt": [
+          "Search PortNorth for an MCP server that adds subtitles to a video."
+        ]
+      }
+    }
+  }
+}

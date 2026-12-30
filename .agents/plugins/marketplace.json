@@ -1,0 +1,20 @@
+{
+  "name": "portnorth",
+  "interface": {
+    "displayName": "PortNorth"
+  },
+  "plugins": [
+    {
+      "name": "portnorth",
+      "source": {
+        "source": "local",
+        "path": "./plugins/portnorth"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

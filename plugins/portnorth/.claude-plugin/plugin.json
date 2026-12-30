@@ -1,0 +1,15 @@
+{
+  "name": "portnorth",
+  "version": "0.1.0",
+  "description": "Finds existing public tools for a task: a free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first.",
+  "author": {
+    "name": "PortNorth",
+    "email": "hello@portnorth.ai",
+    "url": "https://portnorth.ai"
+  },
+  "homepage": "https://portnorth.ai",
+  "repository": "https://github.com/k00ki/portnorth",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://portnorth.ai/pages/privacy"
+}
