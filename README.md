@@ -74,6 +74,16 @@ Five real cases and how to read them, including one where nothing clearly fits:
 | `search_capabilities` | Finds listed MCP servers for a problem described in English |
 | `get_capability` | Gives the full record of one result: endpoints, packages, version, source, unknowns |
 
+## Guides by problem
+
+A few servers each, compared from their own documentation. We did not run these servers.
+
+- [Extract tables from a PDF](https://portnorth.ai/pages/pdf-table-extraction), with the silent errors we measured in eight PDF engines
+- [Read web pages and scrape sites](https://portnorth.ai/pages/web-page-to-markdown), with or without an API key
+- [Automate a browser](https://portnorth.ai/pages/browser-automation): Playwright, Chrome DevTools or a cloud browser
+- [Convert Word, PDF and Markdown](https://portnorth.ai/pages/document-conversion), and what a conversion loses
+- [Give an agent read-only access to PostgreSQL](https://portnorth.ai/pages/read-only-database-access), with a role we tested
+
 ## When to use it, and when not
 
 | Worth a search | Not needed |
