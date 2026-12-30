@@ -3,14 +3,7 @@
   "mcpServers": {
     "portnorth": {
       "type": "streamable-http",
-      "url": "https://portnorth.ai/api/v1/mcp?ref=repository",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "none"
-          }
-        }
-      }
+      "url": "https://portnorth.ai/api/v1/mcp?ref=repository"
     }
   }
 }
