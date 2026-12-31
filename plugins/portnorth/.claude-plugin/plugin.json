@@ -1,6 +1,7 @@
 {
   "name": "portnorth",
-  "version": "0.1.1",
+  "displayName": "PortNorth",
+  "version": "0.1.2",
   "description": "Finds existing public tools for a task: a free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first.",
   "author": {
     "name": "PortNorth",
@@ -10,6 +11,18 @@
   "homepage": "https://portnorth.ai",
   "repository": "https://github.com/k00ki/portnorth",
   "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "tool-search",
+    "discovery",
+    "find-tools",
+    "integrations",
+    "search"
+  ],
   "icon": "./assets/icon.png",
-  "privacyPolicyUrl": "https://portnorth.ai/pages/privacy"
+  "privacyPolicyUrl": "https://portnorth.ai/pages/privacy",
+  "supportUrl": "https://github.com/k00ki/portnorth/issues",
+  "documentationUrl": "https://github.com/k00ki/portnorth/blob/main/plugins/portnorth/README.md",
+  "termsOfServiceUrl": "https://portnorth.ai/pages/terms"
 }
