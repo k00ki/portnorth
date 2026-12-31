@@ -62,7 +62,9 @@ English. Your agent can translate your request first.
 No. A server that you find may cost money. The price is usually unknown to us.
 
 **Do you store my question?**
-No. It is used to answer and is not stored. What we do record is on the [privacy page](privacy.md).
+Not when the address carries `ref=repository`, as the examples here do, or `keep=no`. Of other searches we keep the
+text since 31 December 2026, for at most 30 days and without who asked, to improve the search. What else we record is on the
+[privacy page](privacy.md).
 
 **How many requests can I make?**
 60 per minute from one address, 30 at once. One task of an agent can take several.

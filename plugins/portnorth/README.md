@@ -32,13 +32,14 @@ There is no program, no hook and no script in it. Nothing runs on your computer.
 
 ## What it may do
 
-- **Sent to PortNorth:** the search phrase that your AI writes and the id of an entry it opens. Your chat, files and code are not
-  part of a call. The skill tells your AI to leave out names, numbers and anything confidential. That is an instruction to
+- **Sent to PortNorth:** the search phrase that your AI writes, the id of an entry it opens and, for a setup, the name of your
+  program. If you ask what changed in servers you use, their ids and a date. Your chat, files and code are not part of a call. The skill tells your AI to leave out names, numbers and anything confidential. That is an instruction to
   the AI, not a technical barrier.
 - **Asking you first:** the skill tells your AI to ask before it searches, unless you asked for a tool or switched on
   automatic search in your own words. Your program may also ask before it uses a tool, depending on your settings.
 - **Never:** it does not install, connect or run a tool that it finds.
-- **Recorded:** what we keep of a call is in the [privacy policy](https://portnorth.ai/pages/privacy). We do not store your question.
+- **Recorded:** what we keep of a call is in the [privacy policy](https://portnorth.ai/pages/privacy). We do not store
+  the text of searches made through this plugin, nor your list of servers.
 
 Nearly all listed tools are untested by us, and similar entries appear even when none fits. You decide whether to use one. We
 have not shown that an AI solves more tasks with this plugin.

@@ -47,6 +47,7 @@ Then ask your agent something like:
 - Is there an existing MCP server that extracts tables from PDF files?
 - Find MCP servers that convert currencies, and tell me which declare a key.
 - Show the full record of the second result, with its source and what is unknown.
+- Find an MCP server that adds subtitles to a video, and show me how to add it to Claude Code. Do not add it yet.
 
 ## What comes back
 
@@ -71,8 +72,9 @@ Five real cases and how to read them, including one where nothing clearly fits:
 
 | Tool | What it does |
 |---|---|
-| `search_capabilities` | Finds listed MCP servers for a problem described in English |
-| `get_capability` | Gives the full record of one result: endpoints, packages, version, source, unknowns |
+| `search_capabilities` | Finds listed MCP servers for a problem described in English: 10 candidates in a line or two each, or up to 20 |
+| `get_capability` | Gives one of them in full, and the file or command to add it to Claude Code, Codex, Cursor, Gemini CLI or VS Code (not tried in Cursor and VS Code) |
+| `what_changed` | For servers you already use: which were withdrawn, moved or need a new key since a date |
 
 ## Guides by problem
 
@@ -100,7 +102,10 @@ is all we claim: whether it leads to better work is not shown. More: [docs/overv
 
 - **Nearly all entries are untested by us.** `discovered` means only that a public source lists the server.
   It may be broken, unsafe or gone.
-- **Order is likeness of text, not quality.** Similar entries appear even when none fits.
+- **Order says nothing about quality.** It is likeness of text, in short answers with a company's own server ahead
+  when you name the company. Similar entries appear even when none fits.
+- **A setup is not a recommendation.** It may run the maker's code on your computer, and a complete setup does not
+  mean that the server works. Setups were tried in Claude Code, Codex and Gemini CLI, not in Cursor and VS Code.
 - **We have not shown that it makes agents better.** In our own experiments so far, agents with it did not
   solve more tasks than agents without it.
 - **It only shows information.** It never installs, connects to or runs a listed server. Check the source
@@ -114,9 +119,11 @@ Limits and test results in full: [portnorth.ai/pages/capability-search](https://
 
 ## Privacy
 
-There is no account. We do not store your question or your IP address. During a limited observation we do
-record that a call happened, with the name of the calling program and, for most programs, a code made from the
-IP address. What exactly, and for how long: [docs/privacy.md](docs/privacy.md)
+There is no account. We do not store your IP address. Since 31 December 2026 we keep the text of searches for at
+most 30 days, without who asked, to see which problems we answer badly. Searches that carry `ref=repository`, as in
+the examples here, are left out. To refuse in any case, add `keep=no` to the address. During a limited observation
+we also record that a call happened, with the name of the calling program and, for most programs, a code made from
+the IP address. What exactly, and for how long: [docs/privacy.md](docs/privacy.md)
 
 ## Help
 

@@ -4,9 +4,10 @@ PortNorth is a plain MCP server and a plain HTTP address. Free, no key, no sign-
 **You do not need a PortNorth package.** Pick the row that matches what you already use.
 
 - MCP (Streamable HTTP): `https://portnorth.ai/api/v1/mcp?ref=repository`
-- HTTP: `https://portnorth.ai/api/v1/search?q=...`, described in [http-api.md](http-api.md)
+- HTTP: `https://portnorth.ai/api/v1/search?q=...&ref=repository`, described in [http-api.md](http-api.md)
 
-`?ref=repository` in the examples only tells us that a call came from this page. You can remove it.
+`?ref=repository` in the examples tells us that a call came from this page, and that we must not keep the text of the search. If
+you remove it, add `?keep=no` instead to refuse.
 
 It finds MCP servers by the task they should do. Nearly all of them are untested by us, similar
 entries appear even when none fits, and PortNorth never connects to or runs one. If your agent
