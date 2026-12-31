@@ -112,7 +112,7 @@ is all we claim: whether it leads to better work is not shown. More: [docs/overv
   mean that the server works. Setups were tried in Claude Code, Codex and Gemini CLI, not in Cursor and VS Code.
 - **We have not shown that it makes agents better.** In our own experiments so far, agents with it did not
   solve more tasks than agents without it.
-- **It only shows information.** It never installs, connects to or runs a listed server. Check the source
+- **A search only shows information.** It never installs, connects to or runs a listed server. Check the source
   yourself before you do.
 - **If you want your own agent to connect to a server it found**, there is an
   [example file](examples/connect-with-approval) for that. It runs in your program and connects only after a

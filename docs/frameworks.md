@@ -10,7 +10,7 @@ PortNorth is a plain MCP server and a plain HTTP address. Free, no key, no sign-
 you remove it, add `?keep=no` instead to refuse.
 
 It finds MCP servers by the task they should do. Nearly all of them are untested by us, similar
-entries appear even when none fits, and PortNorth never connects to or runs one. If your agent
+entries appear even when none fits, and a search never connects to or runs one. If your agent
 should also use what it finds, see [connect-with-approval](../examples/connect-with-approval).
 
 ## No library at all
