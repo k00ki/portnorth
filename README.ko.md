@@ -29,15 +29,18 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 
 | 프로그램 | 가장 빠른 방법 |
 |---|---|
+| Claude (웹, 데스크톱 앱, Cowork) | [플러그인](https://claude.ai/customize/plugins)에서 **PortNorth**를 찾아 추가 (검색과 추천) |
 | Claude Code | `claude plugin install portnorth --marketplace k00ki/portnorth` (검색과 추천) |
 | Codex | `codex plugin marketplace add k00ki/portnorth && codex plugin add portnorth@portnorth` (검색과 추천) |
 | Cursor | [설치 링크 열기](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
 | VS Code (Copilot) | [설치 링크 열기](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522portnorth%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fportnorth.ai%252Fapi%252Fv1%252Fmcp%253Fref%253Drepository%2522%257D) 또는 [직접 추가](docs/connect.md#vs-code) |
 | OpenClaw | `openclaw mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository" --transport streamable-http` |
-| ChatGPT, Claude 앱 | [설정에서 추가](docs/connect.md#chatgpt) |
+| ChatGPT | [설정에서 추가](docs/connect.md#chatgpt) |
 | 직접 만드는 프로그램 | [HTTP](docs/http-api.md), [Python](examples), [쓰고 있는 프레임워크](docs/frameworks.md)(LangChain, OpenAI, Claude, Vercel AI SDK 등) |
 
-Claude Code와 Codex에는 플러그인 하나로 들어갑니다. 검색 연결과, 언제 찾아볼 만한지 AI에게 알려 주고 먼저 물어보게
+Claude에서 추가했다면 같은 계정으로 로그인한 Claude Code에도 들어갑니다. 두 번 설치하지 마세요.
+
+Claude, Claude Code, Codex에는 플러그인 하나로 들어갑니다. 검색 연결과, 언제 찾아볼 만한지 AI에게 알려 주고 먼저 물어보게
 하는 짧은 글(스킬)이 함께 있습니다. 실행되는 프로그램은 없습니다. 무엇을 할 수 있는지, 확인하는 방법과 제거하는
 방법은 [docs/plugin.md](docs/plugin.md)(영어)에 있습니다. 위의 다른 방법은 검색만 추가합니다.
 

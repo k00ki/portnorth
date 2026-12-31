@@ -1,8 +1,8 @@
 {
   "name": "portnorth",
   "displayName": "PortNorth",
-  "version": "0.1.4",
-  "description": "Finds existing public tools for a task: a free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first.",
+  "version": "0.1.5",
+  "description": "Find MCP servers for a task by what they do. A free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first.",
   "author": {
     "name": "PortNorth",
     "email": "hello@portnorth.ai",

@@ -26,15 +26,18 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 
 | Program | Quickest way |
 |---|---|
+| Claude (web, desktop, Cowork) | Open [Plugins](https://claude.ai/customize/plugins), search for **PortNorth** and select **Add** (search and suggestions) |
 | Claude Code | `claude plugin install portnorth --marketplace k00ki/portnorth` (search and suggestions) |
 | Codex | `codex plugin marketplace add k00ki/portnorth && codex plugin add portnorth@portnorth` (search and suggestions) |
 | Cursor | [Open the install link](https://cursor.com/link/mcp/install?name=portnorth&config=eyJ1cmwiOiJodHRwczovL3BvcnRub3J0aC5haS9hcGkvdjEvbWNwP3JlZj1yZXBvc2l0b3J5In0%3D) |
 | VS Code (Copilot) | [Open the install link](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522portnorth%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fportnorth.ai%252Fapi%252Fv1%252Fmcp%253Fref%253Drepository%2522%257D), or [add it by hand](docs/connect.md#vs-code) |
 | OpenClaw | `openclaw mcp add portnorth --url "https://portnorth.ai/api/v1/mcp?ref=repository" --transport streamable-http` |
-| ChatGPT, Claude apps | [Add it in the settings](docs/connect.md#chatgpt) |
+| ChatGPT | [Add it in the settings](docs/connect.md#chatgpt) |
 | Your own code | [HTTP](docs/http-api.md), [Python](examples) or [your framework](docs/frameworks.md): LangChain, OpenAI, Claude, Vercel AI SDK and others |
 
-For Claude Code and Codex this is one plugin: the search, and a short text (a skill) that tells your AI when a
+Added it in Claude? It also reaches Claude Code when you sign in there with the same account, so do not install it twice.
+
+For Claude, Claude Code and Codex this is one plugin: the search, and a short text (a skill) that tells your AI when a
 search is worth it and to ask you first. It holds no program. What it may do, how to check it and how to remove
 it: **[plugins/portnorth](plugins/portnorth)**. All other ways above add the search only. To have only the search in
 Claude Code or Codex too, or added PortNorth there before: [docs/connect.md](docs/connect.md#claude-code)

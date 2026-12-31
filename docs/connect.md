@@ -17,7 +17,7 @@ All instructions were compared with each product's official documentation on 28 
 | Program | Run by us | Official documentation |
 |---|---|---|
 | [Claude Code](#claude-code) | Yes, version 2.1.358, against a local copy of the service | [MCP](https://code.claude.com/docs/en/mcp) |
-| [Claude apps](#claude-apps) | Yes, both tools | [Custom connectors](https://claude.com/docs/connectors/custom/add-unlisted) |
+| [Claude apps](#claude-apps) | The search only: yes, both tools. The plugin: no | [Custom connectors](https://claude.com/docs/connectors/custom/add-unlisted) |
 | [ChatGPT](#chatgpt) | Yes, on the web with a Plus plan | [Connect and test](https://developers.openai.com/plugins/deploy/connect-chatgpt) |
 | [Codex](#codex) | No, documentation only | [MCP](https://learn.chatgpt.com/docs/extend/mcp) |
 | [Cursor](#cursor) | No, documentation only | [MCP](https://docs.grok.com/build/agents-window/mcp), [install links](https://docs.grok.com/build/agents-window/mcp/install-links) |
@@ -66,6 +66,18 @@ To share it with your team, save [configs/claude-code.mcp.json](../configs/claud
 in the project's main folder. Claude Code asks each person for approval before it uses the server.
 
 ## Claude apps
+
+1. Open [Plugins](https://claude.ai/customize/plugins).
+2. Search for **PortNorth** and select **Add**.
+
+This adds the search and a short text that tells Claude when a search is worth it and to ask you first. On a Team or
+Enterprise plan, an owner decides whether you see the directory. These two steps come from Claude's documentation. We
+have not run them ourselves.
+
+If you added PortNorth as a custom connector before, remove that first, or Claude may see the search twice. If you
+sign in to Claude Code with the same account, the plugin is there too.
+
+### Add the search only
 
 On a Free, Pro, Max or Ultra plan (Free allows one custom connector):
 
