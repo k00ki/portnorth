@@ -1,7 +1,7 @@
 {
   "name": "portnorth",
   "displayName": "PortNorth",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Finds existing public tools for a task: a free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first.",
   "author": {
     "name": "PortNorth",
