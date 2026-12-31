@@ -42,6 +42,9 @@ Claude Code or Codex too, or added PortNorth there before: [docs/connect.md](doc
 Every program, step by step, with what we have run ourselves and what we only read in the official
 documentation: **[docs/connect.md](docs/connect.md)**
 
+Setting up another MCP server, such as Slack, GitHub or Google Calendar? See [setups by tool and by AI
+program](https://portnorth.ai/pages/mcp-setup), with what to do before you add each one.
+
 Then ask your agent something like:
 
 - Is there an existing MCP server that extracts tables from PDF files?
