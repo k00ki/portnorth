@@ -102,8 +102,8 @@ is all we claim: whether it leads to better work is not shown. More: [docs/overv
 
 - **Nearly all entries are untested by us.** `discovered` means only that a public source lists the server.
   It may be broken, unsafe or gone.
-- **Order says nothing about quality.** It is likeness of text, in short answers with a company's own server ahead
-  when you name the company. Similar entries appear even when none fits.
+- **Order says nothing about quality.** It is likeness of text; in short answers a company's own server can move
+  ahead when the question names the company and it fits the task. Similar entries appear even when none fits.
 - **A setup is not a recommendation.** It may run the maker's code on your computer, and a complete setup does not
   mean that the server works. Setups were tried in Claude Code, Codex and Gemini CLI, not in Cursor and VS Code.
 - **We have not shown that it makes agents better.** In our own experiments so far, agents with it did not
