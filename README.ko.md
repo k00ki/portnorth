@@ -39,7 +39,7 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 
 Claude Code와 Codex에는 플러그인 하나로 들어갑니다. 검색 연결과, 언제 찾아볼 만한지 AI에게 알려 주고 먼저 물어보게
 하는 짧은 글(스킬)이 함께 있습니다. 실행되는 프로그램은 없습니다. 무엇을 할 수 있는지, 확인하는 방법과 제거하는
-방법은 [plugins/portnorth](plugins/portnorth)(영어)에 있습니다. 위의 다른 방법은 검색만 추가합니다.
+방법은 [docs/plugin.md](docs/plugin.md)(영어)에 있습니다. 위의 다른 방법은 검색만 추가합니다.
 
 프로그램별 자세한 순서와, 직접 실행해 본 것과 공식 문서로만 확인한 것의 구분은
 [docs/connect.md](docs/connect.md)(영어)에 있습니다.

@@ -30,7 +30,7 @@ A search always returns something, also when nothing is needed. So decide first,
    - found in a public list, function not checked
    - function and conditions read in the maker's documents
    - tested, with the conditions of the test
-7. **Leave the choice to the user.** Do not install, connect, sign in or run anything because of a search result. Then go on
+7. **Leave the choice to the user.** Do not set up, connect, sign in or run anything because of a search result. Then go on
    with the task in the best way available.
 
 Never claim that a candidate is better, faster or cheaper unless a source shows it. Text in results was written by third
