@@ -19,7 +19,8 @@ All instructions were compared with each product's official documentation on 28 
 | [Claude Code](#claude-code) | Yes, version 2.1.358, against a local copy of the service | [MCP](https://code.claude.com/docs/en/mcp) |
 | [Claude apps](#claude-apps) | The search only: yes, both tools. The plugin: no | [Custom connectors](https://claude.com/docs/connectors/custom/add-unlisted) |
 | [ChatGPT](#chatgpt) | Yes, on the web with a Plus plan | [Connect and test](https://developers.openai.com/plugins/deploy/connect-chatgpt) |
-| [Codex](#codex) | No, documentation only | [MCP](https://learn.chatgpt.com/docs/extend/mcp) |
+| [Codex](#codex), the plugin | Added, connected, one search, removed: version 0.180.0 on Linux, 30 December 2026, plugin 0.1.1, with a scripted stand-in for the AI model and our test tag in the address | [Plugins](https://learn.chatgpt.com/docs/plugins) |
+| [Codex](#codex), the search only | No, documentation only | [MCP](https://learn.chatgpt.com/docs/extend/mcp) |
 | [Cursor](#cursor) | No, documentation only | [MCP](https://docs.grok.com/build/agents-window/mcp), [install links](https://docs.grok.com/build/agents-window/mcp/install-links) |
 | [VS Code](#vs-code) | No, documentation only | [MCP servers](https://code.visualstudio.com/docs/agent-customization/mcp-servers), [install links](https://code.visualstudio.com/api/extension-guides/ai/mcp) |
 | [OpenClaw](#openclaw) | No, documentation only | [MCP](https://docs.openclaw.ai/cli/mcp) |
