@@ -11,7 +11,7 @@
     {
       "name": "portnorth",
       "source": "./plugins/portnorth",
-      "description": "Find MCP servers for a task by what they do. A free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it and to ask you first."
+      "description": "Find MCP servers for a task by what they do. A free, read-only search with no sign-in, and a skill that tells your AI when a search is worth it. It may search without asking you."
     }
   ]
 }

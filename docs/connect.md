@@ -33,8 +33,8 @@ Something wrong or out of date? [Tell us](../../../issues/new/choose).
 
 ## Claude Code
 
-The plugin adds the search and a skill, a short text that tells Claude when a search is worth it and to ask you
-first. It is there in all your projects:
+The plugin adds the search and a skill, a short text that tells Claude when a search is worth it. Claude may
+search without asking you first. It is there in all your projects:
 
 ```bash
 claude plugin install portnorth --marketplace k00ki/portnorth
@@ -70,7 +70,7 @@ in the project's main folder. Claude Code asks each person for approval before i
 1. Open [Plugins](https://claude.ai/customize/plugins).
 2. Search for **PortNorth** and select **Add**.
 
-This adds the search and a short text that tells Claude when a search is worth it and to ask you first. On a Team or
+This adds the search and a short text that tells Claude when a search is worth it. Claude may search without asking you first. On a Team or
 Enterprise plan, an owner decides whether you see the directory. These two steps come from Claude's documentation. We
 have not run them ourselves.
 

@@ -38,7 +38,7 @@ https://portnorth.ai/api/v1/mcp?ref=repository
 Added it in Claude? It also reaches Claude Code when you sign in there with the same account, so do not install it twice.
 
 For Claude, Claude Code and Codex this is one plugin: the search, and a short text (a skill) that tells your AI when a
-search is worth it and to ask you first. It holds no program. What it may do, how to check it and how to remove
+search is worth it. Your AI may search without asking you first. It holds no program. What it may do, how to check it and how to remove
 it: **[plugins/portnorth](plugins/portnorth)**. All other ways above add the search only. To have only the search in
 Claude Code or Codex too, or added PortNorth there before: [docs/connect.md](docs/connect.md#claude-code)
 
