@@ -67,7 +67,7 @@ text since 31 December 2026, for at most 30 days and without who asked, to impro
 [privacy page](privacy.md).
 
 **How many requests can I make?**
-60 per minute from one address, 30 at once. One task of an agent can take several.
+Over MCP 120 per minute from one address, 120 at once. Over plain HTTP 60 per minute, 30 at once. One task of an agent can take several.
 
 **Where does the data come from, and how fresh is it?**
 From the official MCP Registry, checked for changes every six hours, and from the public documentation of a

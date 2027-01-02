@@ -20,7 +20,7 @@ If you get JSON, the service works and the problem is in the connection settings
 | Connected, but the agent never uses it | Ask directly: "Search PortNorth for an MCP server that …". In ChatGPT, choose it with `@` |
 | No result fits | Describe the problem in other words, in English. It may also be that nothing listed fits |
 | `No entry with this id` | Copy the whole `id`, including the part before the colon |
-| 429 | Too many requests from one address: 60 per minute, 30 at once. An agent framework sends several per task. Wait for the number of seconds in `Retry-After` |
+| 429 | Too many requests from one address. Over MCP: 120 per minute, 120 at once. Over plain HTTP: 60 per minute, 30 at once. An agent framework sends several per task. Wait for the number of seconds in `Retry-After` |
 | 503 | The index is loading or busy. Try again after some seconds |
 | A server from the results does not work | We do not run it. Ask its publisher, whose links are in the full record |
 

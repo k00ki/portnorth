@@ -50,6 +50,6 @@ Null and `unknown` mean that nobody told us.
 | 429 | Too many requests. Wait for the number of seconds in `Retry-After` |
 | 503 | The index is loading or too many searches run at once. Try again after some seconds |
 
-The limit is 60 requests per minute for each client, with at most 30 at once. One task of an agent over MCP can
-take several requests. `X-RateLimit-Remaining` shows how many you can still
+The limit is 60 requests per minute for each client, with at most 30 at once. The search over MCP has its own limit:
+120 per minute and 120 at once. One task of an agent over MCP can take several requests. `X-RateLimit-Remaining` shows how many you can still
 send at once.

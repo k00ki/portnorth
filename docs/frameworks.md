@@ -262,5 +262,5 @@ results, not that an AI model uses them well.
 **Not run**: the OpenAI and Claude API examples and n8n. They follow the official documentation or
 the source of the current release.
 
-One agent run usually makes 3 to 6 requests. The limit is 60 a minute per network address, with
-room for 30 at once; above it the answer is HTTP 429 with a `Retry-After` header.
+One agent run usually makes 3 to 6 requests. Over MCP the limit is 120 a minute per network address, with
+room for 120 at once; above it the answer is HTTP 429 with a `Retry-After` header.
