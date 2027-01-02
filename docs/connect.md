@@ -16,7 +16,8 @@ All instructions were compared with each product's official documentation on 28 
 
 | Program | Run by us | Official documentation |
 |---|---|---|
-| [Claude Code](#claude-code) | Yes, version 2.1.358, against a local copy of the service | [MCP](https://code.claude.com/docs/en/mcp) |
+| [Claude Code](#claude-code), the plugin | Added, connected, one search, removed: version 2.1.358 on Linux, 30 December 2026, plugin 0.1.1, with a scripted stand-in for the AI model and our test tag in the address | [Plugins](https://code.claude.com/docs/en/plugins/install) |
+| [Claude Code](#claude-code), the search only | Yes, version 2.1.358, against a local copy of the service | [MCP](https://code.claude.com/docs/en/mcp) |
 | [Claude apps](#claude-apps) | The search only: yes, both tools. The plugin: no | [Custom connectors](https://claude.com/docs/connectors/custom/add-unlisted) |
 | [ChatGPT](#chatgpt) | Yes, on the web with a Plus plan | [Connect and test](https://developers.openai.com/plugins/deploy/connect-chatgpt) |
 | [Codex](#codex), the plugin | Added, connected, one search, removed: version 0.180.0 on Linux, 30 December 2026, plugin 0.1.1, with a scripted stand-in for the AI model and our test tag in the address | [Plugins](https://learn.chatgpt.com/docs/plugins) |
