@@ -16,7 +16,7 @@ MCP servers and is often the better choice. We have not shown that PortNorth lea
 
 **How is it different from the official MCP Registry?**
 The registry is our main source. PortNorth lets you search it by problem and lets an agent do that by itself.
-It also holds a few servers that companies document but the registry does not list.
+It also holds a few servers that companies document and some that are only on npm, which the registry does not list.
 
 **Does it make my agent better?**
 We have not shown that. In our own experiments so far, agents with it did not solve more tasks than agents
@@ -41,7 +41,8 @@ Yes. Publishers write the descriptions. We remove some clear cases when we answe
 should treat them as data. Every answer says so.
 
 **Is the first result the best one?**
-Not necessarily. The order is likeness of text. We do not sell places in it.
+Not necessarily. The order is likeness of text; when the question names a company whose own server we know, short answers move
+that server towards the top. It says nothing about quality. We do not sell places in it.
 
 **How can I see whether an entry comes from the company itself?**
 An `id` that begins with `company_docs:` comes from the company's own documentation. For other entries the
@@ -70,8 +71,8 @@ text since 31 December 2026, for at most 30 days and without who asked, to impro
 Over MCP 120 per minute from one address, 120 at once. Over plain HTTP 60 per minute, 30 at once. One task of an agent can take several.
 
 **Where does the data come from, and how fresh is it?**
-From the official MCP Registry, checked for changes every six hours, and from the public documentation of a
-few companies. Each full record shows its source and when we last saw it.
+From the official MCP Registry, checked for changes every six hours, from the public documentation of a
+few companies and, for some other servers, from npm. Each full record shows its source and when we last saw it.
 
 **How do I add, correct or remove my server?**
 Servers in the official MCP Registry appear by themselves, so there is nothing to register with us. To correct

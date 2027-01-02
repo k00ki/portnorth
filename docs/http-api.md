@@ -13,7 +13,8 @@ curl -G "https://portnorth.ai/api/v1/search" \
 | Parameter | Meaning |
 |---|---|
 | `q` | The problem to solve, in English. Required, at most 300 characters |
-| `limit` | Most results to return, 1 to 10. Default 5 |
+| `limit` | Most results to return, 1 to 20. Default 5 |
+| `form` | Optional. `short` gives a line or two for each result; the default is then 10 |
 | `ref` | Optional. Where you found the address |
 
 Each entry in `results`:

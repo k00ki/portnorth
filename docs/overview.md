@@ -7,9 +7,9 @@ how to connect to it, where the entry comes from, and what nobody has checked.
 The tool you need may already exist without you knowing its name, its maker or even what such a tool is
 called. That is the case PortNorth is made for.
 
-- **Wide:** more than 100,000 listed servers, from the official MCP Registry and from the public
-  documentation of a few companies.
-- **Made for agents:** one address, two read-only tools, short structured answers.
+- **Wide:** more than 100,000 listed servers, from the official MCP Registry, from the public
+  documentation of a few companies and some from npm.
+- **Made for agents:** one address, three read-only tools, short structured answers.
 - **Nothing to sign up for:** free, no account, no API key. In beta since 28 December 2026.
 
 ## Three ways to use it
@@ -33,8 +33,9 @@ called. That is the case PortNorth is made for.
 - **Your agent can already do the task.** Summarising a text or writing a small script needs no search.
 - **You want an answer, not a tool.** For facts and news, use web search.
 - **You already know the server you want.** Go straight to its publisher.
-- **You need a recommendation or a tested choice.** We have tested almost none of the entries. The order is
-  likeness of text, not quality.
+- **You need a recommendation or a tested choice.** We have tested almost none of the entries. The order says
+  nothing about quality: it is likeness of text, and a company whose own server we know moves up in short answers
+  when the question names it.
 - **You need the tool to be connected for you.** PortNorth only shows information. Connecting, signing in and
   paying, if needed, are up to you.
 

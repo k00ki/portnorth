@@ -73,7 +73,7 @@ answer = OpenAI().responses.create(
 print(answer.output_text)
 ```
 
-`require_approval` is `always` if you leave it out. The two PortNorth tools only read.
+`require_approval` is `always` if you leave it out. The three PortNorth tools only read.
 
 ### Claude, Messages API (Python, beta)
 

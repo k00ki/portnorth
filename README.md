@@ -79,7 +79,7 @@ Five real cases and how to read them, including one where nothing clearly fits:
 | Tool | What it does |
 |---|---|
 | `search_capabilities` | Finds listed MCP servers for a problem described in English: 10 candidates in a line or two each, or up to 20 |
-| `get_capability` | Gives one of them in full, and the file or command to add it to Claude Code, Codex, Cursor, Gemini CLI or VS Code (not tried in Cursor and VS Code) |
+| `get_capability` | Gives one of them in full, and the file or command to add it to Claude Code, Claude Desktop, Codex, Cursor, Gemini CLI, VS Code or Windsurf (tried only in Claude Code, Codex and Gemini CLI) |
 | `what_changed` | For servers you already use: which were withdrawn, moved or need a new key since a date |
 
 ## Guides by problem
@@ -112,7 +112,7 @@ is all we claim: whether it leads to better work is not shown. More: [docs/overv
   server we know, short answers move that server towards the top. Check that it does your task. Similar entries
   appear even when none fits.
 - **A setup is not a recommendation.** It may run the maker's code on your computer, and a complete setup does not
-  mean that the server works. Setups were tried in Claude Code, Codex and Gemini CLI, not in Cursor and VS Code.
+  mean that the server works. Setups were tried in Claude Code, Codex and Gemini CLI, not in the other programs.
 - **We have not shown that it makes agents better.** In our own experiments so far, agents with it did not
   solve more tasks than agents without it.
 - **A search only shows information.** It never installs, connects to or runs a listed server. Check the source
@@ -142,4 +142,4 @@ feature](../../issues/new/choose) · hello@portnorth.ai
 It holds connection files, the plugin, examples and documentation. The service is hosted, and its source code is not
 here. The files are under the [MIT license](LICENSE). The PortNorth name and logo are not.
 The server data comes from the [official MCP Registry](https://registry.modelcontextprotocol.io) (public
-domain, CC0) and from the public documentation of a few companies.
+domain, CC0), from the public documentation of a few companies and, for some servers that neither lists, from npm.
